@@ -181,7 +181,7 @@ dependencies {
 
     // Mekanism (通用机械) - Project ID: 268560
     // Latest 1.20.1 version: Mekanism-1.20.1-10.4.16.80.jar (File ID needs to be updated)
-    implementation fg.deobf("curse.maven:mekanism-268560:6552911")
+    runtimeOnly fg.deobf("curse.maven:mekanism-268560:6552911")
 
     // Immersive Engineering (沉浸工程) - Project ID: 231951
     // 1.20.1 version (File ID needs to be updated)
